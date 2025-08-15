@@ -1,0 +1,137 @@
+/* ==== Reset ==== */
+*{
+   padding: 0;
+   margin: 0;  
+   box-sizing: border-box;
+}
+
+
+/* ==== Bases ==== */
+body{
+    background-color: rgb(194, 194, 194);
+    font-size: 16px;
+    font-family: sans-serif;
+}
+section .infos-contact p{
+    line-height: 35px;
+    background-color: rgb(247, 247, 247);
+}
+section iframe{
+    border-radius: 5px;
+    width: 100%;
+    height: 500px;
+}
+section h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+section p{
+    margin-bottom: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+/* ==== Etats interactifs ==== */
+a:hover{
+    color: black;
+}
+
+
+/* ==== Banniere ==== */
+nav{
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 50px;
+    background-color: rgb(99, 91, 54);
+    font-size: 18px;
+}
+
+
+/* ==== Liens externes ==== */
+.revenir{
+    position: absolute;
+    left: 3%;
+    padding: 0 0;
+    color: rgb(255, 255, 255); 
+}
+.livraison{
+    margin-left: 39%;
+    padding: 0 0;
+    color: rgb(255, 255, 255);
+}
+.menu{
+    color: rgb(255, 255, 255);
+    position: absolute;
+    right: 3%;
+    padding: 0 0;
+}
+
+
+/* ==== RESPONSIVE ==== */
+@media screen and (max-width: 1070px) {
+
+    nav{
+        padding-bottom: 40px;
+    }
+
+    .livraison{
+        margin-left: 0;
+        position: absolute;
+        left: 42%;
+    }
+
+}
+
+@media screen and (max-width: 660px) {
+    .livraison{
+        margin: 0;
+        margin-right: 0;
+        padding: 0;
+    }
+}
+
+@media screen and (max-width: 513px) {
+
+    .livraison{
+        position: absolute;
+        left: 32%;
+    }
+}
+
+@media screen and (max-width: 495px) {
+    nav{
+        padding-bottom: 55px;
+    }
+
+    .menu{
+        position: absolute;
+        right: 8%;
+    }
+
+    .revenir{
+        position: absolute; 
+        left: 8%;
+    }
+
+    .livraison{
+        left: 29%;
+        top: 30px;
+    }
+}
+
+@media screen and (max-width: 412px) {
+    .menu{
+        right: 1%;
+    }
+
+    .revenir{
+        left: 1%;
+    }
+
+    .livraison{
+        left: 23%;
+    }
+}

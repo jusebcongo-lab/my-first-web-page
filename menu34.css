@@ -1,0 +1,154 @@
+/* ==== Reset ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==== Bases ==== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #3e2723;
+}
+
+
+/* ==== Layout ==== */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #3e2723;
+    color: white;
+    margin-top: 50px;
+}
+footer p {
+    font-size: 0.9rem;
+}
+header {
+    background-color: #3e2723;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* ==== Banniere de navigation ==== */
+.menu-nav span{
+   display: flex;
+   align-items: flex-start;
+   gap: 30px;
+}
+.menu-nav span a{
+    color: white;
+    text-decoration: none;
+}
+.menu-nav span a:hover{
+    color: black;
+}
+.menu-nav ul {
+    list-style: none;
+    padding: 0;
+    z-index: 3;
+}
+.menu-nav ul li {
+    display: inline;
+    margin-right: 15px;
+    z-index: 3;
+}
+.menu-nav ul li a {
+    color: white;
+    text-decoration: none;
+    z-index: 3;
+}
+.menu-nav ul li a:hover{
+    color: black;
+}
+.menu-nav 
+h1 {
+    font-size: 2rem;
+}
+.menu-nav h2{
+    color: white;
+    position: absolute;
+    right: 5px;
+    top: 0;
+    margin-top: 10px;
+}
+
+
+/* ==== structure globale des plats ==== */
+.menu-section {
+    padding: 20px;
+    background-color: #fff;
+    margin: 20px 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-category {
+    margin-bottom: 30px;
+}
+
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.menu-item {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+}
+
+
+/* ==== Description des plats ==== */
+.menu-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-item h3 {
+    margin: 10px 0;
+    font-size: 1.2rem;
+    color: #3e2723;
+}
+
+.menu-item ul {
+    list-style-type: none;
+    padding: 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+
+
+
+/* ==== RESPONSIVE ==== */
+@media screen and (max-width: 745px) {
+    .menu-nav h2{
+        position: static;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    .menu-nav ul{
+        margin-top: 8px;
+    }
+
+    .menu-nav span{
+        margin-top: 8px;
+        padding-right: 0;
+        padding-left: 32px;
+    }
+}

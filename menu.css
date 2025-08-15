@@ -1,0 +1,310 @@
+/* ==== RESET ==== */
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==== BASES ==== */
+body{
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 33px;
+    font-weight: 500;
+    background-color:  rgb(241, 237, 207);
+}
+
+
+/* ==== Titres principaux ==== */
+.title{
+    font-family: sans-serif;
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    margin: 0 0;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+}
+.titre{
+    font-family: sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 10px;
+}
+
+
+/* ==== Liens externes ==== */
+.revenir{
+    position: absolute;
+    left: 3%;
+    padding: 0 0;
+    color: rgb(255, 255, 255); 
+}
+.livraison{
+    margin-left: 575px;
+    margin-right: 0px;
+    padding: 0 0;
+    color: rgb(255, 255, 255);
+}
+.adresse{
+    color: rgb(255, 255, 255);
+    position: absolute;
+    right: 3%;
+    padding: 0 0;
+}
+
+
+/* ==== Banniere principale ==== */
+.nav{
+    font-family: sans-serif;
+    margin-top: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background-color:  #3e2723;
+    font-size: 18px;
+    padding-bottom: 6px;
+    padding-top: 0;
+}
+.nav a{
+    text-decoration: none;
+}  
+
+/* ==== Etats interactifs ==== */
+.nav a:hover{
+    color: black; 
+}
+.link a:hover{
+    color: rgb(180, 180, 180);
+}
+
+
+/* ==== Liens vers autres types de plats ==== */
+.nav-link{
+    position: fixed;
+    top: 82px;
+    bottom: 0;
+    right: 0;
+    padding-top: 35px;
+    padding-left: 40px;
+    padding-right: 40px;
+    background-color: rgb(250, 246, 227);
+}
+.link a{
+    line-height: 60px;
+    text-decoration: none;
+    color: black;
+}
+
+
+/* ==== Layout ==== */
+footer {
+    background-color:  #3e2723;
+    position: sticky;
+    bottom: 0;
+    right: 0;
+    left: 0;
+}
+footer p{
+    text-align: center;
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    font-weight: 100;
+    margin-top: 0;    
+    margin-bottom: 0;
+    color: white;
+}
+span{
+    background-color: rgb(250, 250, 250);
+    padding-bottom: 0;
+}
+
+
+/* ==== Menu complet ==== */
+.menu{
+    display: flex;
+    flex-direction: column; 
+} 
+.menu span{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+
+/* ==== Description des plats ==== */
+.menu img{
+    width: 300px;
+    height: auto;
+    margin-left: 80px;
+    margin-bottom: 120px;
+    margin-top: 80px;
+    border-radius: 6px;
+}
+.menu h2{
+    font-size: 24px;
+    color:  #3e2723;;
+    margin-left: 78px;
+    margin-bottom: 0;
+    margin-top: 80px;
+}
+.menu ul{
+    margin-top: 100px;
+    margin-left: 50px;
+}
+li{
+    font-weight: 100;
+    color: rgb(61, 60, 60);
+}
+
+
+/* ==== RESPONSIVE ==== */
+@media screen and (max-width: 1070px) {
+
+    .nav{
+        padding-bottom: 40px;
+    }
+
+    .nav-link{
+        position: static;
+        top: 71%;
+        padding-top: 30px;
+        padding-bottom: 40px;
+    }
+
+    .livraison{
+        margin-left: 0;
+        position: absolute;
+        left: 42%;
+    }
+
+    footer{
+        position: static;
+    }
+
+}
+
+@media screen and (max-width: 758px) {
+
+    .menu span {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu span{
+        padding-left: 13%;
+        padding-right: 13%;
+        padding-top: 0;
+        background-color: rgb(247, 246, 240);
+    }
+
+    .menu img{
+        margin-top: 0;
+        margin-bottom: 0;
+        margin-left: 80px;
+        width: 68%;
+    }
+
+    .menu ul{
+        margin-top: 0;
+        margin-left: 71px;
+    }
+    
+    .menu h2{
+        padding-top: 30px;
+        margin-left: 0;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .nav{
+        position: static;
+    }
+
+    footer{
+        position: static;
+    }
+}
+
+@media screen and (max-width: 660px) {
+
+    .title{
+        position: static;
+        text-align: center;
+        padding-top: 10px;
+    }
+
+    .titre{
+        padding-top: 0;
+        text-align: center;
+    }
+
+    .livraison{
+        margin: 0;
+        margin-right: 0;
+        padding: 0;
+    }
+
+    .menu span{
+        padding-right: 13%;
+        padding-left: 13%;
+    }
+
+    .menu img{
+        width: 68%;
+    }
+}
+
+@media screen and (max-width: 518px) {
+
+    .menu span{
+       padding-left: 0;
+       padding-right: 10%;
+    }
+
+    .menu img{
+        width: 71%;
+    }
+
+    .menu h2{
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 513px) {
+    .livraison{
+        position: absolute;
+        left: 38%;
+    }
+}
+
+@media screen and (max-width: 495px) {
+
+    .menu span{
+        padding-right: 11%;
+    }
+
+    .nav{
+        padding-bottom: 60px;
+    }
+
+    .adresse{
+        position: absolute;
+        right: 8%;
+    }
+
+    .revenir{
+        position: absolute; 
+        left: 8%;
+    }
+
+    .livraison{
+        left: 32%;
+        top: 100px;
+    }
+}

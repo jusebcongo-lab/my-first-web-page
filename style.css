@@ -1,0 +1,286 @@
+/* ==== RESET ==== */
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==== Bases ==== */
+body{
+    background-color: rgb(245, 243, 226);
+    clear: both;
+    padding-bottom: 40px;
+    font-family: sans-serif;
+}
+h1{
+    text-align: left;
+    margin: 0 0;
+    color: white;
+    padding: 0 200px;
+    font-family: serif;
+    font-weight: 50px;
+    font-style: italic;
+    padding-left: 0;
+}
+h2{
+    font-family: sans-serif;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-size: 22px;
+    padding-top: 30px;
+}
+
+
+/* ==== Image d'accueil ==== */
+.first-block{
+    background-image: url("resto.img/resto.jpg");   
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 500px;
+    width: 100%;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+
+/* ==== Layout ==== */
+header{
+    margin-top: 0;
+    padding-top: 0;
+}
+footer p{
+    margin-top: 50px;
+    text-align: center;
+}
+
+
+/* ==== Liens externes ==== */
+.menu{
+    color: rgb(255, 255, 255);  
+    margin-left: 20px;
+    margin-right: 25px;
+    font-family: sans-serif;
+    font-size: smaller;
+}
+.livraison{
+    color: rgb(255, 255, 255); 
+    font-family: sans-serif;
+    font-size: smaller;
+    margin-right: 25px;
+    margin-left: 25px;
+}
+.adresse{
+    color: rgb(255, 255, 255); 
+    font-family: sans-serif;
+    font-size: smaller;
+    margin-left: 25px;
+}
+
+
+/* ==== Banniere principale ==== */
+.nav {
+    position: sticky;
+    top: 0;
+    right: 0;
+    left: 0;
+    margin-top: 0; 
+    background-color: rgb(99, 91, 54);
+    font-size: 21px;
+    padding-bottom: 5px;
+    padding-top: 0;
+    font-weight: 10px;
+    z-index: 100;
+}
+.nav a{
+   text-decoration: none;
+}
+
+/* ==== Logo reseaux sociaux ==== */
+.instagram{
+    width: 21px;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+}
+.x{
+    width: 21px;
+    position: absolute;
+    top: 15px;
+    right: 95px;
+}
+.fb{
+    width: 21px;
+    position: absolute;
+    top: 15px;
+    right: 165px;
+}
+
+/* ==== Etats interactifs ==== */
+.instagram:hover{
+    width: 24px;
+}
+
+.x:hover{
+    width: 24px;
+}
+
+.fb:hover{
+    width: 24px;
+}
+
+nav a:hover{
+    color: black;
+}
+
+
+/* ==== Textes et paragraphes ==== */
+.intro{
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 19px;
+    font-family: cursive;
+    font-style: italic;
+}
+.conclusion{
+    font-weight: 600;
+    margin-top: 25px;
+    font-size: 18px;
+}
+.first-text{
+    font-size: 18px;
+    line-height: 29px;
+    font-family: 'Dancing Script', sans-serif;
+    color: #1f1e1e;
+}
+.first-text p{
+    margin-bottom: 18px;
+}
+.last-text{
+    font-size: 18px;
+    font-family: sans-serif;
+    line-height: 28px;
+    color: rgb(27, 26, 26);
+}
+.last-text p{
+    margin-bottom: 18px;
+}
+.last-text p:first-child{
+    margin-top: 15px;
+}
+.last-sentence{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: cursive;
+}
+
+
+
+
+/* ==== RESPONSIVE ==== */
+@media screen and (max-width: 718px) {
+
+    h1{
+        text-align: center;
+        padding-right: 0;
+    }
+
+    .nav{
+        padding-bottom: 40px;
+    }
+
+    .x{
+        position: absolute;
+        top: 70px;
+        right: 50%;
+       
+    }
+
+    .instagram{
+        position: absolute;
+        top: 70px;
+        right: 40%;
+    }
+
+    .fb{
+       position: absolute;
+        right: 60%;
+        top: 70px;
+    }  
+
+}
+
+@media screen and (max-width: 520px) {
+
+    .nav{
+        padding-bottom: 52px;
+        position: absolute;
+        top: 400px;
+    }
+
+    .menu{
+        margin: 0;
+        margin-left: 5px;
+        float: left;
+    }
+
+    .adresse{
+        margin: 0;
+        margin-right: 5px;
+        float: right;
+    }
+
+    .livraison{
+        margin: 0;
+        position: absolute;
+        left: 32%;
+    }
+
+}
+
+@media screen and (max-width: 417px)  {
+
+      .nav{
+        padding-bottom: 60px;
+      }
+
+      .menu{
+        margin-left: 10px;
+      }
+
+      .livraison{
+        position: absolute;
+        top: 60px;
+        left: 28%;
+      }
+
+      .menu{
+        margin-left: 30px;
+      }
+
+      .adresse{
+        margin-right: 30px;
+      }
+
+      .x,
+      .instagram,
+      .fb{
+        top: 88px;
+        width: 18px;
+      }
+
+      .fb:hover{
+        width: 21px;
+      }
+
+      .instagram:hover{
+        width: 21px;
+      }
+
+      .x:hover{
+        width: 21px;
+      }
+    
+}

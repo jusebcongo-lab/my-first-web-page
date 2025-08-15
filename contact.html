@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta title="Livraison/Majestic River">
+    <link href="contact.css" rel="stylesheet">
+</head>
+<body>
+    <a href="index.html">Revenir a l'accueil</a>    
+        
+         <!-- Images à côté du formulaire -->
+        <header class="images-livraison">
+          <img src="">
+        </header>          
+
+    <section class="livraison">
+      
+        <!-- Formulaire -->
+        <form class="form-livraison">
+            <h2>Livraison à domicile</h2>
+            <p>Commandez vos plats préférés et recevez-les directement chez vous !</p>
+    
+            <!-- Nom -->
+            <label for="nom">Nom complet :</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+    
+            <!-- Téléphone -->
+            <label for="tel">Téléphone :</label>
+            <input type="tel" id="tel" name="tel" placeholder="+243 ..." required>
+    
+            <!-- Adresse -->
+            <label for="adresse">Adresse complète :</label>
+            <textarea id="adresse" name="adresse" placeholder="Votre adresse complète" required></textarea>
+    
+            <!-- Sélection du plat -->
+            <label for="plat">Choisissez votre plat :</label>
+            <select id="plat" name="plat" required>
+                <option value="">-- Sélectionnez un plat --</option>
+                <option value="poulet">Poulet rôti aux herbes</option>
+                <option value="boeuf">Filet de bœuf sauce forestière</option>
+                <option value="poisson">Poisson méditerranéen</option>
+                <option value="pates">Spaghetti bolognaise</option>
+            </select>
+    
+            <!-- Quantité -->
+            <label for="quantite">Quantité :</label>
+            <input type="number" id="quantite" name="quantite" min="1" value="1">
+    
+            <!-- Mode de paiement -->
+            <label for="paiement">Mode de paiement :</label>
+            <select id="paiement" name="paiement" required>
+                <option value="">-- Choisissez --</option>
+                <option value="especes">Espèces à la livraison</option>
+                <option value="mobile">Mobile Money</option>
+                <option value="carte">Carte bancaire</option>
+            </select>
+    
+            <!-- Bouton -->
+            <button type="submit">Commander maintenant</button>
+        </form>
+        
+
+
+    </section>      
+
+       
+    
+</body>
+</html>
